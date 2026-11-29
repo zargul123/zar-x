@@ -1,17 +1,17 @@
 ========================================================
   ZAR X GRADER — trend-claim report card (v2)
 ========================================================
-  Rows in all notebooks: 2442 (576 duplicate candle-claims discarded)
-  Unique claims        : 1866
-  Not yet gradable     : 844 (younger than 24h of market)
+  Rows in all notebooks: 2445 (576 duplicate candle-claims discarded)
+  Unique claims        : 1869
+  Not yet gradable     : 850 (younger than 24h of market)
   No directional claim : 183 (MIXED)
-  GRADED               : 839
-  CORRECT              : 448  (53.4%)
-    BTC-USD: 138/255 (54%)
-    ETH-USD: 152/296 (51%)
-    SOL-USD: 158/288 (55%)
-  ALWAYS-UP PARROT     : 432/1022 (42.3%)  <- the bar to beat
-  Verdict              : system BEATS the parrot (53.4% vs 42.3%)
+  GRADED               : 836
+  CORRECT              : 451  (53.9%)
+    BTC-USD: 139/254 (55%)
+    ETH-USD: 153/295 (52%)
+    SOL-USD: 159/287 (55%)
+  ALWAYS-UP PARROT     : 432/1019 (42.4%)  <- the bar to beat
+  Verdict              : system BEATS the parrot (53.9% vs 42.4%)
   (In an up-drifting market the parrot scores high with
    zero skill. Beating the COIN means nothing; beating
    the PARROT is the honest bar. Small samples lie.)
