@@ -3,13 +3,13 @@ ZAR X - THE PAPER-WATCH
 PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
 ==============================================================================
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
-  followed since 2026-11-16; last completed day in the store: 2026-12-01
-  this run: 2026-12-02 08:45:30 UTC
+  followed since 2026-11-16; last completed day in the store: 2026-12-02
+  this run: 2026-12-03 11:16:56 UTC
 
 NEW THIS RUN - 0 signal(s), 0 ending(s)
 
 OPEN NOW - 30 trade(s) with at least one ending still open
-  combined rule BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 67,951.70
+  combined rule BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 67,935.02
   combined rule BTC   SHORT since 2026-11-22 at 60,215.78 | fixed: stop 65,047.80 target 50,461.42 | trailing: stop now 65,047.80
   combined rule ETH   SHORT since 2026-11-17 at 1,820.68 | fixed: stop 2,000.41 target 1,458.49 | trailing: stop now 1,984.37
   combined rule SOL   SHORT since 2026-11-17 at 71.5800 | fixed: stop 78.9606 target 56.7114 | trailing: stop now 78.9606
@@ -24,7 +24,7 @@ OPEN NOW - 30 trade(s) with at least one ending still open
   combined rule ADA   SHORT since 2026-11-17 at 0.1532 | fixed: stop 0.1711 target 0.1172 | trailing: stop now 0.1711
   combined rule AAVE  SHORT since 2026-11-17 at 108.55 | fixed: stop 122.06 target 81.3736 | trailing: stop now 118.77
   combined rule BCH   SHORT since 2026-11-17 at 208.60 | fixed: stop 230.95 target 163.58 | trailing: stop now 230.95
-  trend alone   BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 67,951.70
+  trend alone   BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 67,935.02
   trend alone   BTC   SHORT since 2026-11-22 at 60,215.78 | fixed: stop 65,047.80 target 50,461.42 | trailing: stop now 65,047.80
   trend alone   ETH   SHORT since 2026-11-17 at 1,820.68 | fixed: stop 2,000.41 target 1,458.49 | trailing: stop now 1,984.37
   trend alone   SOL   SHORT since 2026-11-17 at 71.5800 | fixed: stop 78.9606 target 56.7114 | trailing: stop now 78.9606
