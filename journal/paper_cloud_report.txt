@@ -4,53 +4,9 @@ PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
 ==============================================================================
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
   followed since 2026-11-16; last completed day in the store: 2026-12-04
-  this run: 2026-12-05 07:25:42 UTC
+  this run: 2026-12-05 17:01:51 UTC
 
-NEW THIS RUN - 22 signal(s), 22 ending(s)
-  ENDED   combined rule BTC   SHORT fixed exit    on 2026-12-04 (target): +19.83 dollars
-  ENDED   combined rule ETH   SHORT fixed exit    on 2026-12-04 (target): +19.87 dollars
-  ENDED   combined rule SOL   SHORT fixed exit    on 2026-12-04 (target): +19.88 dollars
-  ENDED   combined rule XRP   SHORT fixed exit    on 2026-12-04 (target): +19.88 dollars
-  ENDED   combined rule BNB   SHORT fixed exit    on 2026-12-04 (target): +19.84 dollars
-  ENDED   combined rule DOGE  SHORT fixed exit    on 2026-12-04 (target): +19.88 dollars
-  ENDED   combined rule LINK  SHORT fixed exit    on 2026-12-04 (target): +19.88 dollars
-  ENDED   combined rule AVAX  SHORT fixed exit    on 2026-12-04 (target): +19.91 dollars
-  ENDED   combined rule ADA   SHORT fixed exit    on 2026-12-04 (target): +19.89 dollars
-  ENDED   combined rule AAVE  SHORT fixed exit    on 2026-12-04 (target): +19.90 dollars
-  ENDED   combined rule BCH   SHORT fixed exit    on 2026-12-04 (target): +19.88 dollars
-  ENDED   trend alone   BTC   SHORT fixed exit    on 2026-12-04 (target): +19.83 dollars
-  ENDED   trend alone   ETH   SHORT fixed exit    on 2026-12-04 (target): +19.87 dollars
-  ENDED   trend alone   SOL   SHORT fixed exit    on 2026-12-04 (target): +19.88 dollars
-  ENDED   trend alone   XRP   SHORT fixed exit    on 2026-12-04 (target): +19.88 dollars
-  ENDED   trend alone   BNB   SHORT fixed exit    on 2026-12-04 (target): +19.84 dollars
-  ENDED   trend alone   DOGE  SHORT fixed exit    on 2026-12-04 (target): +19.88 dollars
-  ENDED   trend alone   LINK  SHORT fixed exit    on 2026-12-04 (target): +19.88 dollars
-  ENDED   trend alone   AVAX  SHORT fixed exit    on 2026-12-04 (target): +19.91 dollars
-  ENDED   trend alone   ADA   SHORT fixed exit    on 2026-12-04 (target): +19.89 dollars
-  ENDED   trend alone   AAVE  SHORT fixed exit    on 2026-12-04 (target): +19.90 dollars
-  ENDED   trend alone   BCH   SHORT fixed exit    on 2026-12-04 (target): +19.88 dollars
-  SIGNAL  combined rule BTC   SHORT entry 2026-12-05 at 45,500.00  stop 51,404.22  target 33,623.31  size 76.73 dollars  [LATE by 7 hours]
-  SIGNAL  combined rule ETH   SHORT entry 2026-12-05 at 1,414.43  stop 1,583.76  target 1,073.64  size 83.14 dollars  [LATE by 7 hours]
-  SIGNAL  combined rule SOL   SHORT entry 2026-12-05 at 57.6100  stop 65.5473  target 41.6491  size 72.28 dollars  [LATE by 7 hours]
-  SIGNAL  combined rule XRP   SHORT entry 2026-12-05 at 0.7357  stop 0.8315  target 0.5429  size 76.44 dollars  [LATE by 7 hours]
-  SIGNAL  combined rule BNB   SHORT entry 2026-12-05 at 430.48  stop 481.42  target 327.95  size 84.11 dollars  [LATE by 7 hours]
-  SIGNAL  combined rule DOGE  SHORT entry 2026-12-05 at 0.0470  stop 0.0533  target 0.0345  size 75.41 dollars  [LATE by 7 hours]
-  SIGNAL  combined rule LINK  SHORT entry 2026-12-05 at 7.5630  stop 8.4939  target 5.6898  size 80.87 dollars  [LATE by 7 hours]
-  SIGNAL  combined rule AVAX  SHORT entry 2026-12-05 at 5.4420  stop 6.1284  target 4.0610  size 78.93 dollars  [LATE by 7 hours]
-  SIGNAL  combined rule ADA   SHORT entry 2026-12-05 at 0.1216  stop 0.1374  target 0.0898  size 76.65 dollars  [LATE by 7 hours]
-  SIGNAL  combined rule AAVE  SHORT entry 2026-12-05 at 77.2300  stop 88.9225  target 53.7292  size 65.80 dollars  [LATE by 7 hours]
-  SIGNAL  combined rule BCH   SHORT entry 2026-12-05 at 173.10  stop 196.15  target 126.75  size 74.79 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   BTC   SHORT entry 2026-12-05 at 45,500.00  stop 51,404.22  target 33,623.31  size 76.73 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   ETH   SHORT entry 2026-12-05 at 1,414.43  stop 1,583.76  target 1,073.64  size 83.14 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   SOL   SHORT entry 2026-12-05 at 57.6100  stop 65.5473  target 41.6491  size 72.28 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   XRP   SHORT entry 2026-12-05 at 0.7357  stop 0.8315  target 0.5429  size 76.44 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   BNB   SHORT entry 2026-12-05 at 430.48  stop 481.42  target 327.95  size 84.11 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   DOGE  SHORT entry 2026-12-05 at 0.0470  stop 0.0533  target 0.0345  size 75.41 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   LINK  SHORT entry 2026-12-05 at 7.5630  stop 8.4939  target 5.6898  size 80.87 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   AVAX  SHORT entry 2026-12-05 at 5.4420  stop 6.1284  target 4.0610  size 78.93 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   ADA   SHORT entry 2026-12-05 at 0.1216  stop 0.1374  target 0.0898  size 76.65 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   AAVE  SHORT entry 2026-12-05 at 77.2300  stop 88.9225  target 53.7292  size 65.80 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   BCH   SHORT entry 2026-12-05 at 173.10  stop 196.15  target 126.75  size 74.79 dollars  [LATE by 7 hours]
+NEW THIS RUN - 0 signal(s), 0 ending(s)
 
 OPEN NOW - 52 trade(s) with at least one ending still open
   combined rule BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 54,500.19
