@@ -3,10 +3,16 @@ ZAR X - THE PAPER-WATCH
 PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
 ==============================================================================
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
-  followed since 2026-11-16; last completed day in the store: 2026-12-08
-  this run: 2026-12-09 16:23:17 UTC
+  followed since 2026-11-16; last completed day in the store: 2026-12-09
+  this run: 2026-12-10 06:44:41 UTC
 
-NEW THIS RUN - 0 signal(s), 0 ending(s)
+NEW THIS RUN - 2 signal(s), 4 ending(s)
+  ENDED   combined rule XRP   SHORT fixed exit    on 2026-12-09 (stop): -10.12 dollars
+  ENDED   combined rule XRP   SHORT trailing exit on 2026-12-09 (first stop): -10.12 dollars
+  ENDED   trend alone   XRP   SHORT fixed exit    on 2026-12-09 (stop): -10.12 dollars
+  ENDED   trend alone   XRP   SHORT trailing exit on 2026-12-09 (first stop): -10.12 dollars
+  SIGNAL  combined rule XRP   SHORT entry 2026-12-10 at 0.8152  stop 0.9019  target 0.6406  size 93.53 dollars  [LATE by 7 hours]
+  SIGNAL  trend alone   XRP   SHORT entry 2026-12-10 at 0.8152  stop 0.9019  target 0.6406  size 93.53 dollars  [LATE by 7 hours]
 
 OPEN NOW - 52 trade(s) with at least one ending still open
   combined rule BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 52,078.90
@@ -17,7 +23,7 @@ OPEN NOW - 52 trade(s) with at least one ending still open
   combined rule SOL   SHORT since 2026-11-17 at 71.5800 | fixed: ended | trailing: stop now 71.4629
   combined rule SOL   SHORT since 2026-12-05 at 57.6100 | fixed: stop 65.5473 target 41.6491 | trailing: stop now 65.5473
   combined rule XRP   SHORT since 2026-11-17 at 0.9553 | fixed: ended | trailing: stop now 0.9338
-  combined rule XRP   SHORT since 2026-12-05 at 0.7357 | fixed: stop 0.8315 target 0.5429 | trailing: stop now 0.8315
+  combined rule XRP   SHORT since 2026-12-10 at 0.8152 | fixed: stop 0.9019 target 0.6406 | trailing: stop now 0.9019
   combined rule BNB   SHORT since 2026-11-17 at 591.24 | fixed: ended | trailing: stop now 503.88
   combined rule BNB   SHORT since 2026-11-22 at 548.61 | fixed: ended | trailing: stop now 514.53
   combined rule BNB   SHORT since 2026-12-05 at 430.48 | fixed: stop 481.42 target 327.95 | trailing: stop now 481.42
@@ -43,7 +49,7 @@ OPEN NOW - 52 trade(s) with at least one ending still open
   trend alone   SOL   SHORT since 2026-11-17 at 71.5800 | fixed: ended | trailing: stop now 71.4629
   trend alone   SOL   SHORT since 2026-12-05 at 57.6100 | fixed: stop 65.5473 target 41.6491 | trailing: stop now 65.5473
   trend alone   XRP   SHORT since 2026-11-17 at 0.9553 | fixed: ended | trailing: stop now 0.9338
-  trend alone   XRP   SHORT since 2026-12-05 at 0.7357 | fixed: stop 0.8315 target 0.5429 | trailing: stop now 0.8315
+  trend alone   XRP   SHORT since 2026-12-10 at 0.8152 | fixed: stop 0.9019 target 0.6406 | trailing: stop now 0.9019
   trend alone   BNB   SHORT since 2026-11-17 at 591.24 | fixed: ended | trailing: stop now 503.88
   trend alone   BNB   SHORT since 2026-11-22 at 548.61 | fixed: ended | trailing: stop now 514.53
   trend alone   BNB   SHORT since 2026-12-05 at 430.48 | fixed: stop 481.42 target 327.95 | trailing: stop now 481.42
@@ -65,30 +71,30 @@ OPEN NOW - 52 trade(s) with at least one ending still open
 THE RECORD - every signal, the same 1% at risk each, on a pretend 1,000 dollars
   ("days" = different entry days: ten coins signalling on one day is one market move)
   record                                        trades  days   won     PF   1,000 became   worst dip
-  combined rule / fixed exit / 13 coins             14     3    13  25.54       1,278.30        1.0%
+  combined rule / fixed exit / 13 coins             15     3    13  12.76       1,265.36        2.0%
   combined rule / fixed exit / original 3            4     2     4      -       1,081.78        0.0%
-  combined rule / trailing exit / 13 coins           1     1     0   0.00         989.89        1.0%
+  combined rule / trailing exit / 13 coins           2     1     0   0.00         979.87        2.0%
   combined rule / trailing exit / original 3         0     0     0      -       1,000.00        0.0%
-  trend alone / fixed exit / 13 coins               14     3    13  25.54       1,278.30        1.0%
+  trend alone / fixed exit / 13 coins               15     3    13  12.76       1,265.36        2.0%
   trend alone / fixed exit / original 3              4     2     4      -       1,081.78        0.0%
-  trend alone / trailing exit / 13 coins             1     1     0   0.00         989.89        1.0%
+  trend alone / trailing exit / 13 coins             2     1     0   0.00         979.87        2.0%
   trend alone / trailing exit / original 3           0     0     0      -       1,000.00        0.0%
 
 THE PORTFOLIO LINE - the same trades under a limit (way B). Not used to judge a rule.
   limit on total open risk: 4% of the account (not final - his to change)
   record                                         1,000 became   full  reduced  not taken
-  combined rule / fixed exit / 13 coins              1,079.07      0       27          0
+  combined rule / fixed exit / 13 coins              1,075.71      0       28          0
   combined rule / fixed exit / original 3            1,081.78      7        0          0
-  combined rule / trailing exit / 13 coins           1,000.00      0       13         14
+  combined rule / trailing exit / 13 coins           1,000.00      0       13         15
   combined rule / trailing exit / original 3         1,000.00      4        0          3
-  trend alone / fixed exit / 13 coins                1,079.07      0       27          0
+  trend alone / fixed exit / 13 coins                1,075.71      0       28          0
   trend alone / fixed exit / original 3              1,081.78      7        0          0
-  trend alone / trailing exit / 13 coins             1,000.00      0       13         14
+  trend alone / trailing exit / 13 coins             1,000.00      0       13         15
   trend alone / trailing exit / original 3           1,000.00      4        0          3
 
 HEALTH
   signals written ON TIME (within 6 hours of the entry day opening): 6
-  signals written LATE (worked out afterwards): 48
+  signals written LATE (worked out afterwards): 50
   THE TWO RECORDS AGREE: all 26 rows both hold are the same in the cloud's record and the laptop's, and neither lacks a row dated up to 2026-11-18
 
 Not counted: funding paid or received while a position is held. Prices are spot.
