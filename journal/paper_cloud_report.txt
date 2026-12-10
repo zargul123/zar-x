@@ -4,15 +4,9 @@ PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
 ==============================================================================
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
   followed since 2026-11-16; last completed day in the store: 2026-12-09
-  this run: 2026-12-10 06:44:41 UTC
+  this run: 2026-12-10 23:57:53 UTC
 
-NEW THIS RUN - 2 signal(s), 4 ending(s)
-  ENDED   combined rule XRP   SHORT fixed exit    on 2026-12-09 (stop): -10.12 dollars
-  ENDED   combined rule XRP   SHORT trailing exit on 2026-12-09 (first stop): -10.12 dollars
-  ENDED   trend alone   XRP   SHORT fixed exit    on 2026-12-09 (stop): -10.12 dollars
-  ENDED   trend alone   XRP   SHORT trailing exit on 2026-12-09 (first stop): -10.12 dollars
-  SIGNAL  combined rule XRP   SHORT entry 2026-12-10 at 0.8152  stop 0.9019  target 0.6406  size 93.53 dollars  [LATE by 7 hours]
-  SIGNAL  trend alone   XRP   SHORT entry 2026-12-10 at 0.8152  stop 0.9019  target 0.6406  size 93.53 dollars  [LATE by 7 hours]
+NEW THIS RUN - 0 signal(s), 0 ending(s)
 
 OPEN NOW - 52 trade(s) with at least one ending still open
   combined rule BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 52,078.90
