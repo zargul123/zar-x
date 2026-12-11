@@ -3,8 +3,8 @@ ZAR X - THE PAPER-WATCH
 PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
 ==============================================================================
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
-  followed since 2026-11-16; last completed day in the store: 2026-12-09
-  this run: 2026-12-10 23:57:53 UTC
+  followed since 2026-11-16; last completed day in the store: 2026-12-10
+  this run: 2026-12-11 14:51:49 UTC
 
 NEW THIS RUN - 0 signal(s), 0 ending(s)
 
@@ -23,9 +23,9 @@ OPEN NOW - 52 trade(s) with at least one ending still open
   combined rule BNB   SHORT since 2026-12-05 at 430.48 | fixed: stop 481.42 target 327.95 | trailing: stop now 481.42
   combined rule DOGE  SHORT since 2026-11-17 at 0.0589 | fixed: ended | trailing: stop now 0.0568
   combined rule DOGE  SHORT since 2026-12-05 at 0.0470 | fixed: stop 0.0533 target 0.0345 | trailing: stop now 0.0533
-  combined rule NEAR  SHORT since 2026-11-17 at 3.1610 | fixed: stop 3.6338 target 2.2106 | trailing: stop now 3.6338
+  combined rule NEAR  SHORT since 2026-11-17 at 3.1610 | fixed: stop 3.6338 target 2.2106 | trailing: stop now 3.5689
   combined rule UNI   SHORT since 2026-11-17 at 5.1690 | fixed: stop 6.0629 target 3.3735 | trailing: stop now 5.5169
-  combined rule LINK  SHORT since 2026-11-17 at 9.1420 | fixed: ended | trailing: stop now 9.2572
+  combined rule LINK  SHORT since 2026-11-17 at 9.1420 | fixed: ended | trailing: stop now 9.1632
   combined rule LINK  SHORT since 2026-12-05 at 7.5630 | fixed: stop 8.4939 target 5.6898 | trailing: stop now 8.4939
   combined rule AVAX  SHORT since 2026-11-17 at 7.1200 | fixed: ended | trailing: stop now 7.2172
   combined rule AVAX  SHORT since 2026-12-05 at 5.4420 | fixed: stop 6.1284 target 4.0610 | trailing: stop now 6.1284
@@ -49,9 +49,9 @@ OPEN NOW - 52 trade(s) with at least one ending still open
   trend alone   BNB   SHORT since 2026-12-05 at 430.48 | fixed: stop 481.42 target 327.95 | trailing: stop now 481.42
   trend alone   DOGE  SHORT since 2026-11-17 at 0.0589 | fixed: ended | trailing: stop now 0.0568
   trend alone   DOGE  SHORT since 2026-12-05 at 0.0470 | fixed: stop 0.0533 target 0.0345 | trailing: stop now 0.0533
-  trend alone   NEAR  SHORT since 2026-11-17 at 3.1610 | fixed: stop 3.6338 target 2.2106 | trailing: stop now 3.6338
+  trend alone   NEAR  SHORT since 2026-11-17 at 3.1610 | fixed: stop 3.6338 target 2.2106 | trailing: stop now 3.5689
   trend alone   UNI   SHORT since 2026-11-17 at 5.1690 | fixed: stop 6.0629 target 3.3735 | trailing: stop now 5.5169
-  trend alone   LINK  SHORT since 2026-11-17 at 9.1420 | fixed: ended | trailing: stop now 9.2572
+  trend alone   LINK  SHORT since 2026-11-17 at 9.1420 | fixed: ended | trailing: stop now 9.1632
   trend alone   LINK  SHORT since 2026-12-05 at 7.5630 | fixed: stop 8.4939 target 5.6898 | trailing: stop now 8.4939
   trend alone   AVAX  SHORT since 2026-11-17 at 7.1200 | fixed: ended | trailing: stop now 7.2172
   trend alone   AVAX  SHORT since 2026-12-05 at 5.4420 | fixed: stop 6.1284 target 4.0610 | trailing: stop now 6.1284
