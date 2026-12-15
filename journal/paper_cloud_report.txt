@@ -3,8 +3,8 @@ ZAR X - THE PAPER-WATCH
 PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
 ==============================================================================
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
-  followed since 2026-11-16; last completed day in the store: 2026-12-13
-  this run: 2026-12-14 22:16:34 UTC
+  followed since 2026-11-16; last completed day in the store: 2026-12-14
+  this run: 2026-12-15 16:39:37 UTC
 
 NEW THIS RUN - 0 signal(s), 0 ending(s)
 
@@ -14,7 +14,7 @@ OPEN NOW - 52 trade(s) with at least one ending still open
   combined rule BTC   SHORT since 2026-12-05 at 45,500.00 | fixed: stop 51,404.22 target 33,623.31 | trailing: stop now 51,404.22
   combined rule ETH   SHORT since 2026-11-17 at 1,820.68 | fixed: ended | trailing: stop now 1,691.06
   combined rule ETH   SHORT since 2026-12-05 at 1,414.43 | fixed: stop 1,583.76 target 1,073.64 | trailing: stop now 1,583.76
-  combined rule SOL   SHORT since 2026-11-17 at 71.5800 | fixed: ended | trailing: stop now 71.4629
+  combined rule SOL   SHORT since 2026-11-17 at 71.5800 | fixed: ended | trailing: stop now 70.7129
   combined rule SOL   SHORT since 2026-12-05 at 57.6100 | fixed: stop 65.5473 target 41.6491 | trailing: stop now 65.5473
   combined rule XRP   SHORT since 2026-11-17 at 0.9553 | fixed: ended | trailing: stop now 0.9338
   combined rule XRP   SHORT since 2026-12-10 at 0.8152 | fixed: stop 0.9019 target 0.6406 | trailing: stop now 0.9019
@@ -23,13 +23,13 @@ OPEN NOW - 52 trade(s) with at least one ending still open
   combined rule BNB   SHORT since 2026-12-05 at 430.48 | fixed: stop 481.42 target 327.95 | trailing: stop now 481.42
   combined rule DOGE  SHORT since 2026-11-17 at 0.0589 | fixed: ended | trailing: stop now 0.0568
   combined rule DOGE  SHORT since 2026-12-05 at 0.0470 | fixed: stop 0.0533 target 0.0345 | trailing: stop now 0.0533
-  combined rule NEAR  SHORT since 2026-11-17 at 3.1610 | fixed: stop 3.6338 target 2.2106 | trailing: stop now 3.4239
+  combined rule NEAR  SHORT since 2026-11-17 at 3.1610 | fixed: stop 3.6338 target 2.2106 | trailing: stop now 3.2459
   combined rule UNI   SHORT since 2026-11-17 at 5.1690 | fixed: stop 6.0629 target 3.3735 | trailing: stop now 5.5169
-  combined rule LINK  SHORT since 2026-11-17 at 9.1420 | fixed: ended | trailing: stop now 9.1142
+  combined rule LINK  SHORT since 2026-11-17 at 9.1420 | fixed: ended | trailing: stop now 8.8772
   combined rule LINK  SHORT since 2026-12-05 at 7.5630 | fixed: stop 8.4939 target 5.6898 | trailing: stop now 8.4939
   combined rule AVAX  SHORT since 2026-11-17 at 7.1200 | fixed: ended | trailing: stop now 7.2172
   combined rule AVAX  SHORT since 2026-12-05 at 5.4420 | fixed: stop 6.1284 target 4.0610 | trailing: stop now 6.1284
-  combined rule ADA   SHORT since 2026-11-17 at 0.1532 | fixed: ended | trailing: stop now 0.1575
+  combined rule ADA   SHORT since 2026-11-17 at 0.1532 | fixed: ended | trailing: stop now 0.1536
   combined rule ADA   SHORT since 2026-12-05 at 0.1216 | fixed: stop 0.1374 target 0.0898 | trailing: stop now 0.1374
   combined rule AAVE  SHORT since 2026-11-17 at 108.55 | fixed: ended | trailing: stop now 103.55
   combined rule AAVE  SHORT since 2026-12-09 at 88.6400 | fixed: stop 100.24 target 65.2985 | trailing: stop now 100.24
@@ -40,7 +40,7 @@ OPEN NOW - 52 trade(s) with at least one ending still open
   trend alone   BTC   SHORT since 2026-12-05 at 45,500.00 | fixed: stop 51,404.22 target 33,623.31 | trailing: stop now 51,404.22
   trend alone   ETH   SHORT since 2026-11-17 at 1,820.68 | fixed: ended | trailing: stop now 1,691.06
   trend alone   ETH   SHORT since 2026-12-05 at 1,414.43 | fixed: stop 1,583.76 target 1,073.64 | trailing: stop now 1,583.76
-  trend alone   SOL   SHORT since 2026-11-17 at 71.5800 | fixed: ended | trailing: stop now 71.4629
+  trend alone   SOL   SHORT since 2026-11-17 at 71.5800 | fixed: ended | trailing: stop now 70.7129
   trend alone   SOL   SHORT since 2026-12-05 at 57.6100 | fixed: stop 65.5473 target 41.6491 | trailing: stop now 65.5473
   trend alone   XRP   SHORT since 2026-11-17 at 0.9553 | fixed: ended | trailing: stop now 0.9338
   trend alone   XRP   SHORT since 2026-12-10 at 0.8152 | fixed: stop 0.9019 target 0.6406 | trailing: stop now 0.9019
@@ -49,13 +49,13 @@ OPEN NOW - 52 trade(s) with at least one ending still open
   trend alone   BNB   SHORT since 2026-12-05 at 430.48 | fixed: stop 481.42 target 327.95 | trailing: stop now 481.42
   trend alone   DOGE  SHORT since 2026-11-17 at 0.0589 | fixed: ended | trailing: stop now 0.0568
   trend alone   DOGE  SHORT since 2026-12-05 at 0.0470 | fixed: stop 0.0533 target 0.0345 | trailing: stop now 0.0533
-  trend alone   NEAR  SHORT since 2026-11-17 at 3.1610 | fixed: stop 3.6338 target 2.2106 | trailing: stop now 3.4239
+  trend alone   NEAR  SHORT since 2026-11-17 at 3.1610 | fixed: stop 3.6338 target 2.2106 | trailing: stop now 3.2459
   trend alone   UNI   SHORT since 2026-11-17 at 5.1690 | fixed: stop 6.0629 target 3.3735 | trailing: stop now 5.5169
-  trend alone   LINK  SHORT since 2026-11-17 at 9.1420 | fixed: ended | trailing: stop now 9.1142
+  trend alone   LINK  SHORT since 2026-11-17 at 9.1420 | fixed: ended | trailing: stop now 8.8772
   trend alone   LINK  SHORT since 2026-12-05 at 7.5630 | fixed: stop 8.4939 target 5.6898 | trailing: stop now 8.4939
   trend alone   AVAX  SHORT since 2026-11-17 at 7.1200 | fixed: ended | trailing: stop now 7.2172
   trend alone   AVAX  SHORT since 2026-12-05 at 5.4420 | fixed: stop 6.1284 target 4.0610 | trailing: stop now 6.1284
-  trend alone   ADA   SHORT since 2026-11-17 at 0.1532 | fixed: ended | trailing: stop now 0.1575
+  trend alone   ADA   SHORT since 2026-11-17 at 0.1532 | fixed: ended | trailing: stop now 0.1536
   trend alone   ADA   SHORT since 2026-12-05 at 0.1216 | fixed: stop 0.1374 target 0.0898 | trailing: stop now 0.1374
   trend alone   AAVE  SHORT since 2026-11-17 at 108.55 | fixed: ended | trailing: stop now 103.55
   trend alone   AAVE  SHORT since 2026-12-09 at 88.6400 | fixed: stop 100.24 target 65.2985 | trailing: stop now 100.24
