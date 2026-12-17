@@ -4,13 +4,9 @@ PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
 ==============================================================================
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
   followed since 2026-11-16; last completed day in the store: 2026-12-16
-  this run: 2026-12-17 00:51:50 UTC
+  this run: 2026-12-17 14:10:38 UTC
 
-NEW THIS RUN - 2 signal(s), 2 ending(s)
-  ENDED   combined rule NEAR  SHORT fixed exit    on 2026-12-16 (target): +19.92 dollars
-  ENDED   trend alone   NEAR  SHORT fixed exit    on 2026-12-16 (target): +19.92 dollars
-  SIGNAL  combined rule NEAR  SHORT entry 2026-12-17 at 2.2610  stop 2.7059  target 1.3678  size 50.67 dollars  [ON TIME]
-  SIGNAL  trend alone   NEAR  SHORT entry 2026-12-17 at 2.2610  stop 2.7059  target 1.3678  size 50.67 dollars  [ON TIME]
+NEW THIS RUN - 0 signal(s), 0 ending(s)
 
 OPEN NOW - 54 trade(s) with at least one ending still open
   combined rule BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 52,078.90
