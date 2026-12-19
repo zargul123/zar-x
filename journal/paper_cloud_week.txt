@@ -1,5 +1,5 @@
 ==============================================================================
-ZAR X - THE PAPER-WATCH - THE WEEK 2026-12-11 to 2026-12-17
+ZAR X - THE PAPER-WATCH - THE WEEK 2026-12-12 to 2026-12-18
 PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
 NUMBERS ONLY. The reading of them is done in a session: say "weekly autopsy".
@@ -24,21 +24,21 @@ THE TWO EXITS ON THE SAME TRADES (every trade both of whose endings have happene
   trend alone      2 trades: fixed    -20.23, trailing    -20.23 dollars; trailing did better on 0, worse on 0, the same on 2
 
 THE MARKET THIS WEEK
-  BTC     -4.43% over the week; below its 100-day average
-  ETH     -0.81% over the week; below its 100-day average
-  SOL     -3.24% over the week; below its 100-day average
-  XRP     -2.37% over the week; below its 100-day average
-  BNB     -1.16% over the week; below its 100-day average
-  DOGE    -2.71% over the week; below its 100-day average
-  NEAR   -14.73% over the week; below its 100-day average
-  UNI     +6.75% over the week; below its 100-day average
-  LINK    +3.94% over the week; below its 100-day average
-  AVAX    +5.96% over the week; below its 100-day average
-  ADA     +2.33% over the week; below its 100-day average
-  AAVE    +1.69% over the week; below its 100-day average
-  BCH     -0.99% over the week; below its 100-day average
+  BTC     -2.60% over the week; below its 100-day average
+  ETH     +4.56% over the week; below its 100-day average
+  SOL     +0.70% over the week; below its 100-day average
+  XRP     -0.52% over the week; below its 100-day average
+  BNB     -0.63% over the week; below its 100-day average
+  DOGE    +1.27% over the week; below its 100-day average
+  NEAR    -8.22% over the week; below its 100-day average
+  UNI    +15.56% over the week; below its 100-day average
+  LINK    +8.41% over the week; below its 100-day average
+  AVAX    +6.62% over the week; below its 100-day average
+  ADA     +4.88% over the week; below its 100-day average
+  AAVE    +8.91% over the week; below its 100-day average
+  BCH     -5.24% over the week; below its 100-day average
   above their 100-day average: 0; below: 13
-  mood index this week: from 5 to 8 (last: 8, Extreme Fear)
+  mood index this week: from 5 to 10 (last: 10, Extreme Fear)
 
 THE RECORD SINCE THE START
   record                                        trades  days   won     PF   1,000 became   worst dip
