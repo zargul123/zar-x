@@ -3,17 +3,26 @@ ZAR X - THE PAPER-WATCH
 PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
 ==============================================================================
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
-  followed since 2026-11-16; last completed day in the store: 2026-12-18
-  this run: 2026-12-19 18:13:30 UTC
+  followed since 2026-11-16; last completed day in the store: 2026-12-19
+  this run: 2026-12-20 00:43:12 UTC
 
-NEW THIS RUN - 0 signal(s), 0 ending(s)
+NEW THIS RUN - 2 signal(s), 8 ending(s)
+  ENDED   combined rule ETH   SHORT fixed exit    on 2026-12-19 (stop): -10.13 dollars
+  ENDED   combined rule ETH   SHORT trailing exit on 2026-12-19 (first stop): -10.13 dollars
+  ENDED   combined rule AVAX  SHORT fixed exit    on 2026-12-19 (stop): -10.13 dollars
+  ENDED   combined rule AVAX  SHORT trailing exit on 2026-12-19 (first stop): -10.13 dollars
+  ENDED   trend alone   ETH   SHORT fixed exit    on 2026-12-19 (stop): -10.13 dollars
+  ENDED   trend alone   ETH   SHORT trailing exit on 2026-12-19 (first stop): -10.13 dollars
+  ENDED   trend alone   AVAX  SHORT fixed exit    on 2026-12-19 (stop): -10.13 dollars
+  ENDED   trend alone   AVAX  SHORT trailing exit on 2026-12-19 (first stop): -10.13 dollars
+  SIGNAL  trend alone   ETH   SHORT entry 2026-12-20 at 1,564.01  stop 1,702.12  target 1,285.44  size 112.55 dollars  [ON TIME]
+  SIGNAL  trend alone   AVAX  SHORT entry 2026-12-20 at 6.1450  stop 6.5739  target 5.2779  size 142.17 dollars  [ON TIME]
 
-OPEN NOW - 54 trade(s) with at least one ending still open
+OPEN NOW - 52 trade(s) with at least one ending still open
   combined rule BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 52,078.90
   combined rule BTC   SHORT since 2026-11-22 at 60,215.78 | fixed: ended | trailing: stop now 52,802.96
   combined rule BTC   SHORT since 2026-12-05 at 45,500.00 | fixed: stop 51,404.22 target 33,623.31 | trailing: stop now 51,404.22
   combined rule ETH   SHORT since 2026-11-17 at 1,820.68 | fixed: ended | trailing: stop now 1,691.06
-  combined rule ETH   SHORT since 2026-12-05 at 1,414.43 | fixed: stop 1,583.76 target 1,073.64 | trailing: stop now 1,583.76
   combined rule SOL   SHORT since 2026-11-17 at 71.5800 | fixed: ended | trailing: stop now 69.0429
   combined rule SOL   SHORT since 2026-12-05 at 57.6100 | fixed: stop 65.5473 target 41.6491 | trailing: stop now 65.5473
   combined rule XRP   SHORT since 2026-11-17 at 0.9553 | fixed: ended | trailing: stop now 0.9318
@@ -29,7 +38,6 @@ OPEN NOW - 54 trade(s) with at least one ending still open
   combined rule LINK  SHORT since 2026-11-17 at 9.1420 | fixed: ended | trailing: stop now 8.8772
   combined rule LINK  SHORT since 2026-12-05 at 7.5630 | fixed: stop 8.4939 target 5.6898 | trailing: stop now 8.4939
   combined rule AVAX  SHORT since 2026-11-17 at 7.1200 | fixed: ended | trailing: stop now 7.2172
-  combined rule AVAX  SHORT since 2026-12-05 at 5.4420 | fixed: stop 6.1284 target 4.0610 | trailing: stop now 6.1284
   combined rule ADA   SHORT since 2026-11-17 at 0.1532 | fixed: ended | trailing: stop now 0.1536
   combined rule ADA   SHORT since 2026-12-05 at 0.1216 | fixed: stop 0.1374 target 0.0898 | trailing: stop now 0.1374
   combined rule AAVE  SHORT since 2026-11-17 at 108.55 | fixed: ended | trailing: stop now 103.55
@@ -40,7 +48,7 @@ OPEN NOW - 54 trade(s) with at least one ending still open
   trend alone   BTC   SHORT since 2026-11-22 at 60,215.78 | fixed: ended | trailing: stop now 52,802.96
   trend alone   BTC   SHORT since 2026-12-05 at 45,500.00 | fixed: stop 51,404.22 target 33,623.31 | trailing: stop now 51,404.22
   trend alone   ETH   SHORT since 2026-11-17 at 1,820.68 | fixed: ended | trailing: stop now 1,691.06
-  trend alone   ETH   SHORT since 2026-12-05 at 1,414.43 | fixed: stop 1,583.76 target 1,073.64 | trailing: stop now 1,583.76
+  trend alone   ETH   SHORT since 2026-12-20 at 1,564.01 | fixed: stop 1,702.12 target 1,285.44 | trailing: stop now 1,702.12
   trend alone   SOL   SHORT since 2026-11-17 at 71.5800 | fixed: ended | trailing: stop now 69.0429
   trend alone   SOL   SHORT since 2026-12-05 at 57.6100 | fixed: stop 65.5473 target 41.6491 | trailing: stop now 65.5473
   trend alone   XRP   SHORT since 2026-11-17 at 0.9553 | fixed: ended | trailing: stop now 0.9318
@@ -56,7 +64,7 @@ OPEN NOW - 54 trade(s) with at least one ending still open
   trend alone   LINK  SHORT since 2026-11-17 at 9.1420 | fixed: ended | trailing: stop now 8.8772
   trend alone   LINK  SHORT since 2026-12-05 at 7.5630 | fixed: stop 8.4939 target 5.6898 | trailing: stop now 8.4939
   trend alone   AVAX  SHORT since 2026-11-17 at 7.1200 | fixed: ended | trailing: stop now 7.2172
-  trend alone   AVAX  SHORT since 2026-12-05 at 5.4420 | fixed: stop 6.1284 target 4.0610 | trailing: stop now 6.1284
+  trend alone   AVAX  SHORT since 2026-12-20 at 6.1450 | fixed: stop 6.5739 target 5.2779 | trailing: stop now 6.5739
   trend alone   ADA   SHORT since 2026-11-17 at 0.1532 | fixed: ended | trailing: stop now 0.1536
   trend alone   ADA   SHORT since 2026-12-05 at 0.1216 | fixed: stop 0.1374 target 0.0898 | trailing: stop now 0.1374
   trend alone   AAVE  SHORT since 2026-11-17 at 108.55 | fixed: ended | trailing: stop now 103.55
@@ -67,29 +75,29 @@ OPEN NOW - 54 trade(s) with at least one ending still open
 THE RECORD - every signal, the same 1% at risk each, on a pretend 1,000 dollars
   ("days" = different entry days: ten coins signalling on one day is one market move)
   record                                        trades  days   won     PF   1,000 became   worst dip
-  combined rule / fixed exit / 13 coins             16     3    14  13.75       1,290.57        2.0%
-  combined rule / fixed exit / original 3            4     2     4      -       1,081.78        0.0%
-  combined rule / trailing exit / 13 coins           2     1     0   0.00         979.87        2.0%
-  combined rule / trailing exit / original 3         0     0     0      -       1,000.00        0.0%
-  trend alone / fixed exit / 13 coins               16     3    14  13.75       1,290.57        2.0%
-  trend alone / fixed exit / original 3              4     2     4      -       1,081.78        0.0%
-  trend alone / trailing exit / 13 coins             2     1     0   0.00         979.87        2.0%
-  trend alone / trailing exit / original 3           0     0     0      -       1,000.00        0.0%
+  combined rule / fixed exit / 13 coins             18     3    14   6.87       1,264.55        2.1%
+  combined rule / fixed exit / original 3            5     3     4   7.83       1,070.81        1.0%
+  combined rule / trailing exit / 13 coins           4     1     0   0.00         960.11        4.0%
+  combined rule / trailing exit / original 3         1     1     0   0.00         989.87        1.0%
+  trend alone / fixed exit / 13 coins               18     3    14   6.87       1,264.55        2.1%
+  trend alone / fixed exit / original 3              5     3     4   7.83       1,070.81        1.0%
+  trend alone / trailing exit / 13 coins             4     1     0   0.00         960.11        4.0%
+  trend alone / trailing exit / original 3           1     1     0   0.00         989.87        1.0%
 
 THE PORTFOLIO LINE - the same trades under a limit (way B). Not used to judge a rule.
   limit on total open risk: 4% of the account (not final - his to change)
   record                                         1,000 became   full  reduced  not taken
-  combined rule / fixed exit / 13 coins              1,082.30      0       29          0
-  combined rule / fixed exit / original 3            1,081.78      7        0          0
+  combined rule / fixed exit / 13 coins              1,075.56      0       29          0
+  combined rule / fixed exit / original 3            1,070.81      7        0          0
   combined rule / trailing exit / 13 coins           1,000.00      0       13         16
   combined rule / trailing exit / original 3         1,000.00      4        0          3
-  trend alone / fixed exit / 13 coins                1,082.30      0       29          0
-  trend alone / fixed exit / original 3              1,081.78      7        0          0
-  trend alone / trailing exit / 13 coins             1,000.00      0       13         16
-  trend alone / trailing exit / original 3           1,000.00      4        0          3
+  trend alone / fixed exit / 13 coins                1,075.56      0       31          0
+  trend alone / fixed exit / original 3              1,070.81      8        0          0
+  trend alone / trailing exit / 13 coins             1,000.00      0       13         18
+  trend alone / trailing exit / original 3           1,000.00      4        0          4
 
 HEALTH
-  signals written ON TIME (within 6 hours of the entry day opening): 8
+  signals written ON TIME (within 6 hours of the entry day opening): 10
   signals written LATE (worked out afterwards): 50
   THE TWO RECORDS AGREE: all 26 rows both hold are the same in the cloud's record and the laptop's, and neither lacks a row dated up to 2026-11-18
 

@@ -1,5 +1,5 @@
 ==============================================================================
-ZAR X - THE PAPER-WATCH - THE WEEK 2026-12-12 to 2026-12-18
+ZAR X - THE PAPER-WATCH - THE WEEK 2026-12-13 to 2026-12-19
 PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
 NUMBERS ONLY. The reading of them is done in a session: say "weekly autopsy".
@@ -9,64 +9,72 @@ SIGNALS THIS WEEK - 2
   2026-12-17  combined rule NEAR  SHORT at 2.2610  [on time]
   2026-12-17  trend alone   NEAR  SHORT at 2.2610  [on time]
 
-ENDINGS THIS WEEK - 2
+ENDINGS THIS WEEK - 10
   2026-12-16  combined rule NEAR  SHORT fixed exit    target                                 +19.92 dollars after 30 day(s)
   2026-12-16  trend alone   NEAR  SHORT fixed exit    target                                 +19.92 dollars after 30 day(s)
+  2026-12-19  combined rule ETH   SHORT fixed exit    stop                                   -10.13 dollars after 15 day(s)
+  2026-12-19  combined rule ETH   SHORT trailing exit first stop                             -10.13 dollars after 15 day(s)
+  2026-12-19  combined rule AVAX  SHORT fixed exit    stop                                   -10.13 dollars after 15 day(s)
+  2026-12-19  combined rule AVAX  SHORT trailing exit first stop                             -10.13 dollars after 15 day(s)
+  2026-12-19  trend alone   ETH   SHORT fixed exit    stop                                   -10.13 dollars after 15 day(s)
+  2026-12-19  trend alone   ETH   SHORT trailing exit first stop                             -10.13 dollars after 15 day(s)
+  2026-12-19  trend alone   AVAX  SHORT fixed exit    stop                                   -10.13 dollars after 15 day(s)
+  2026-12-19  trend alone   AVAX  SHORT trailing exit first stop                             -10.13 dollars after 15 day(s)
 
 THIS WEEK, BY RECORD (dollars on the pretend 1,000, every signal at 1% risk)
-  combined rule / fixed exit       1 ended,   1 won,    +19.92 dollars
-  combined rule / trailing exit    0 ended,   0 won,     +0.00 dollars
-  trend alone   / fixed exit       1 ended,   1 won,    +19.92 dollars
-  trend alone   / trailing exit    0 ended,   0 won,     +0.00 dollars
+  combined rule / fixed exit       3 ended,   1 won,     -0.34 dollars
+  combined rule / trailing exit    2 ended,   0 won,    -20.26 dollars
+  trend alone   / fixed exit       3 ended,   1 won,     -0.34 dollars
+  trend alone   / trailing exit    2 ended,   0 won,    -20.26 dollars
 
 THE TWO EXITS ON THE SAME TRADES (every trade both of whose endings have happened, since the start)
-  combined rule    2 trades: fixed    -20.23, trailing    -20.23 dollars; trailing did better on 0, worse on 0, the same on 2
-  trend alone      2 trades: fixed    -20.23, trailing    -20.23 dollars; trailing did better on 0, worse on 0, the same on 2
+  combined rule    4 trades: fixed    -40.50, trailing    -40.50 dollars; trailing did better on 0, worse on 0, the same on 4
+  trend alone      4 trades: fixed    -40.50, trailing    -40.50 dollars; trailing did better on 0, worse on 0, the same on 4
 
 THE MARKET THIS WEEK
-  BTC     -2.60% over the week; below its 100-day average
-  ETH     +4.56% over the week; below its 100-day average
-  SOL     +0.70% over the week; below its 100-day average
-  XRP     -0.52% over the week; below its 100-day average
-  BNB     -0.63% over the week; below its 100-day average
-  DOGE    +1.27% over the week; below its 100-day average
-  NEAR    -8.22% over the week; below its 100-day average
-  UNI    +15.56% over the week; below its 100-day average
-  LINK    +8.41% over the week; below its 100-day average
-  AVAX    +6.62% over the week; below its 100-day average
-  ADA     +4.88% over the week; below its 100-day average
-  AAVE    +8.91% over the week; below its 100-day average
-  BCH     -5.24% over the week; below its 100-day average
+  BTC     -1.15% over the week; below its 100-day average
+  ETH     +7.25% over the week; below its 100-day average
+  SOL     +5.59% over the week; below its 100-day average
+  XRP     +2.06% over the week; below its 100-day average
+  BNB     +1.05% over the week; below its 100-day average
+  DOGE    +5.40% over the week; below its 100-day average
+  NEAR    -1.94% over the week; below its 100-day average
+  UNI    +20.36% over the week; below its 100-day average
+  LINK   +10.94% over the week; below its 100-day average
+  AVAX    +7.45% over the week; below its 100-day average
+  ADA     +8.18% over the week; below its 100-day average
+  AAVE    +8.42% over the week; below its 100-day average
+  BCH     -0.86% over the week; below its 100-day average
   above their 100-day average: 0; below: 13
-  mood index this week: from 5 to 10 (last: 10, Extreme Fear)
+  mood index this week: from 5 to 12 (last: 12, Extreme Fear)
 
 THE RECORD SINCE THE START
   record                                        trades  days   won     PF   1,000 became   worst dip
-  combined rule / fixed exit / 13 coins             16     3    14  13.75       1,290.57        2.0%
-  combined rule / fixed exit / original 3            4     2     4      -       1,081.78        0.0%
-  combined rule / trailing exit / 13 coins           2     1     0   0.00         979.87        2.0%
-  combined rule / trailing exit / original 3         0     0     0      -       1,000.00        0.0%
-  trend alone / fixed exit / 13 coins               16     3    14  13.75       1,290.57        2.0%
-  trend alone / fixed exit / original 3              4     2     4      -       1,081.78        0.0%
-  trend alone / trailing exit / 13 coins             2     1     0   0.00         979.87        2.0%
-  trend alone / trailing exit / original 3           0     0     0      -       1,000.00        0.0%
+  combined rule / fixed exit / 13 coins             18     3    14   6.87       1,264.55        2.1%
+  combined rule / fixed exit / original 3            5     3     4   7.83       1,070.81        1.0%
+  combined rule / trailing exit / 13 coins           4     1     0   0.00         960.11        4.0%
+  combined rule / trailing exit / original 3         1     1     0   0.00         989.87        1.0%
+  trend alone / fixed exit / 13 coins               18     3    14   6.87       1,264.55        2.1%
+  trend alone / fixed exit / original 3              5     3     4   7.83       1,070.81        1.0%
+  trend alone / trailing exit / 13 coins             4     1     0   0.00         960.11        4.0%
+  trend alone / trailing exit / original 3           1     1     0   0.00         989.87        1.0%
 
 THE PORTFOLIO LINE (way B)
   limit on total open risk: 4% of the account (not final - his to change)
   record                                         1,000 became   full  reduced  not taken
-  combined rule / fixed exit / 13 coins              1,082.30      0       29          0
-  combined rule / fixed exit / original 3            1,081.78      7        0          0
+  combined rule / fixed exit / 13 coins              1,075.56      0       29          0
+  combined rule / fixed exit / original 3            1,070.81      7        0          0
   combined rule / trailing exit / 13 coins           1,000.00      0       13         16
   combined rule / trailing exit / original 3         1,000.00      4        0          3
-  trend alone / fixed exit / 13 coins                1,082.30      0       29          0
-  trend alone / fixed exit / original 3              1,081.78      7        0          0
-  trend alone / trailing exit / 13 coins             1,000.00      0       13         16
-  trend alone / trailing exit / original 3           1,000.00      4        0          3
+  trend alone / fixed exit / 13 coins                1,075.56      0       31          0
+  trend alone / fixed exit / original 3              1,070.81      8        0          0
+  trend alone / trailing exit / 13 coins             1,000.00      0       13         18
+  trend alone / trailing exit / original 3           1,000.00      4        0          4
 
-OPEN NOW - 54
+OPEN NOW - 52
 
 HEALTH
-  signals written ON TIME (within 6 hours of the entry day opening): 8
+  signals written ON TIME (within 6 hours of the entry day opening): 10
   signals written LATE (worked out afterwards): 50
   THE TWO RECORDS AGREE: all 26 rows both hold are the same in the cloud's record and the laptop's, and neither lacks a row dated up to 2026-11-18
 
