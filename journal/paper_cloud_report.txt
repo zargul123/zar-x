@@ -4,19 +4,9 @@ PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
 ==============================================================================
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
   followed since 2026-11-16; last completed day in the store: 2026-12-19
-  this run: 2026-12-20 00:43:12 UTC
+  this run: 2026-12-20 11:57:11 UTC
 
-NEW THIS RUN - 2 signal(s), 8 ending(s)
-  ENDED   combined rule ETH   SHORT fixed exit    on 2026-12-19 (stop): -10.13 dollars
-  ENDED   combined rule ETH   SHORT trailing exit on 2026-12-19 (first stop): -10.13 dollars
-  ENDED   combined rule AVAX  SHORT fixed exit    on 2026-12-19 (stop): -10.13 dollars
-  ENDED   combined rule AVAX  SHORT trailing exit on 2026-12-19 (first stop): -10.13 dollars
-  ENDED   trend alone   ETH   SHORT fixed exit    on 2026-12-19 (stop): -10.13 dollars
-  ENDED   trend alone   ETH   SHORT trailing exit on 2026-12-19 (first stop): -10.13 dollars
-  ENDED   trend alone   AVAX  SHORT fixed exit    on 2026-12-19 (stop): -10.13 dollars
-  ENDED   trend alone   AVAX  SHORT trailing exit on 2026-12-19 (first stop): -10.13 dollars
-  SIGNAL  trend alone   ETH   SHORT entry 2026-12-20 at 1,564.01  stop 1,702.12  target 1,285.44  size 112.55 dollars  [ON TIME]
-  SIGNAL  trend alone   AVAX  SHORT entry 2026-12-20 at 6.1450  stop 6.5739  target 5.2779  size 142.17 dollars  [ON TIME]
+NEW THIS RUN - 0 signal(s), 0 ending(s)
 
 OPEN NOW - 52 trade(s) with at least one ending still open
   combined rule BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 52,078.90
