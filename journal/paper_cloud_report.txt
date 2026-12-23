@@ -4,16 +4,9 @@ PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
 ==============================================================================
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
   followed since 2026-11-16; last completed day in the store: 2026-12-22
-  this run: 2026-12-23 02:05:53 UTC
+  this run: 2026-12-23 08:41:42 UTC
 
-NEW THIS RUN - 1 signal(s), 6 ending(s)
-  ENDED   combined rule ADA   SHORT trailing exit on 2026-12-22 (trailing stop): -0.41 dollars
-  ENDED   combined rule ADA   SHORT fixed exit    on 2026-12-22 (stop): -10.12 dollars
-  ENDED   combined rule ADA   SHORT trailing exit on 2026-12-22 (first stop): -10.12 dollars
-  ENDED   trend alone   ADA   SHORT trailing exit on 2026-12-22 (trailing stop): -0.41 dollars
-  ENDED   trend alone   ADA   SHORT fixed exit    on 2026-12-22 (stop): -10.12 dollars
-  ENDED   trend alone   ADA   SHORT trailing exit on 2026-12-22 (first stop): -10.12 dollars
-  SIGNAL  trend alone   ADA   SHORT entry 2026-12-23 at 0.1305  stop 0.1435  target 0.1043  size 99.79 dollars  [ON TIME]
+NEW THIS RUN - 0 signal(s), 0 ending(s)
 
 OPEN NOW - 49 trade(s) with at least one ending still open
   combined rule BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 52,078.90
