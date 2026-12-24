@@ -1,19 +1,18 @@
 ==============================================================================
-ZAR X - THE PAPER-WATCH - THE WEEK 2026-12-16 to 2026-12-22
+ZAR X - THE PAPER-WATCH - THE WEEK 2026-12-17 to 2026-12-23
 PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
 NUMBERS ONLY. The reading of them is done in a session: say "weekly autopsy".
 ==============================================================================
 
-SIGNALS THIS WEEK - 4
+SIGNALS THIS WEEK - 5
   2026-12-17  combined rule NEAR  SHORT at 2.2610  [on time]
   2026-12-17  trend alone   NEAR  SHORT at 2.2610  [on time]
   2026-12-20  trend alone   ETH   SHORT at 1,564.01  [on time]
   2026-12-20  trend alone   AVAX  SHORT at 6.1450  [on time]
+  2026-12-23  trend alone   ADA   SHORT at 0.1305  [on time]
 
-ENDINGS THIS WEEK - 16
-  2026-12-16  combined rule NEAR  SHORT fixed exit    target                                 +19.92 dollars after 30 day(s)
-  2026-12-16  trend alone   NEAR  SHORT fixed exit    target                                 +19.92 dollars after 30 day(s)
+ENDINGS THIS WEEK - 14
   2026-12-19  combined rule ETH   SHORT fixed exit    stop                                   -10.13 dollars after 15 day(s)
   2026-12-19  combined rule ETH   SHORT trailing exit first stop                             -10.13 dollars after 15 day(s)
   2026-12-19  combined rule AVAX  SHORT fixed exit    stop                                   -10.13 dollars after 15 day(s)
@@ -30,9 +29,9 @@ ENDINGS THIS WEEK - 16
   2026-12-22  trend alone   ADA   SHORT trailing exit first stop                             -10.12 dollars after 18 day(s)
 
 THIS WEEK, BY RECORD (dollars on the pretend 1,000, every signal at 1% risk)
-  combined rule / fixed exit       4 ended,   1 won,    -10.47 dollars
+  combined rule / fixed exit       3 ended,   0 won,    -30.39 dollars
   combined rule / trailing exit    4 ended,   0 won,    -30.80 dollars
-  trend alone   / fixed exit       4 ended,   1 won,    -10.47 dollars
+  trend alone   / fixed exit       3 ended,   0 won,    -30.39 dollars
   trend alone   / trailing exit    4 ended,   0 won,    -30.80 dollars
 
 THE TWO EXITS ON THE SAME TRADES (every trade both of whose endings have happened, since the start)
@@ -40,21 +39,21 @@ THE TWO EXITS ON THE SAME TRADES (every trade both of whose endings have happene
   trend alone      6 trades: fixed    -30.73, trailing    -51.03 dollars; trailing did better on 0, worse on 1, the same on 5
 
 THE MARKET THIS WEEK
-  BTC     +8.41% over the week; below its 100-day average
-  ETH    +11.99% over the week; below its 100-day average
-  SOL    +10.06% over the week; below its 100-day average
-  XRP     +5.12% over the week; below its 100-day average
-  BNB     +7.07% over the week; below its 100-day average
-  DOGE   +16.00% over the week; below its 100-day average
-  NEAR    -4.03% over the week; below its 100-day average
-  UNI    +15.20% over the week; below its 100-day average
-  LINK   +13.65% over the week; below its 100-day average
-  AVAX    +5.78% over the week; below its 100-day average
-  ADA     +9.03% over the week; below its 100-day average
-  AAVE    +8.11% over the week; below its 100-day average
-  BCH     +3.18% over the week; below its 100-day average
+  BTC     +6.88% over the week; below its 100-day average
+  ETH    +12.19% over the week; below its 100-day average
+  SOL     +9.28% over the week; below its 100-day average
+  XRP     +5.67% over the week; below its 100-day average
+  BNB     +5.49% over the week; below its 100-day average
+  DOGE   +13.00% over the week; below its 100-day average
+  NEAR    -1.95% over the week; below its 100-day average
+  UNI    +13.09% over the week; below its 100-day average
+  LINK   +10.83% over the week; below its 100-day average
+  AVAX    +2.96% over the week; below its 100-day average
+  ADA     +5.63% over the week; below its 100-day average
+  AAVE    +7.08% over the week; below its 100-day average
+  BCH     +4.10% over the week; below its 100-day average
   above their 100-day average: 0; below: 13
-  mood index this week: from 6 to 14 (last: 12, Extreme Fear)
+  mood index this week: from 8 to 14 (last: 10, Extreme Fear)
 
 THE RECORD SINCE THE START
   record                                        trades  days   won     PF   1,000 became   worst dip
