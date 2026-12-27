@@ -3,12 +3,13 @@ ZAR X - THE PAPER-WATCH
 PAPER ONLY. NO MONEY. NO ORDER IS EVER SENT.
 ==============================================================================
   THIS IS THE CLOUD's RECORD (journal/paper_cloud/)
-  followed since 2026-11-16; last completed day in the store: 2026-12-25
-  this run: 2026-12-26 16:13:27 UTC
+  followed since 2026-11-16; last completed day in the store: 2026-12-26
+  this run: 2026-12-27 00:32:52 UTC
 
-NEW THIS RUN - 0 signal(s), 0 ending(s)
+NEW THIS RUN - 1 signal(s), 0 ending(s)
+  SIGNAL  combined rule ADA   SHORT entry 2026-12-27 at 0.1271  stop 0.1403  target 0.1006  size 96.08 dollars  [ON TIME]
 
-OPEN NOW - 49 trade(s) with at least one ending still open
+OPEN NOW - 50 trade(s) with at least one ending still open
   combined rule BTC   SHORT since 2026-11-17 at 64,882.88 | fixed: ended | trailing: stop now 52,078.90
   combined rule BTC   SHORT since 2026-11-22 at 60,215.78 | fixed: ended | trailing: stop now 52,802.96
   combined rule BTC   SHORT since 2026-12-05 at 45,500.00 | fixed: stop 51,404.22 target 33,623.31 | trailing: stop now 51,404.22
@@ -28,6 +29,7 @@ OPEN NOW - 49 trade(s) with at least one ending still open
   combined rule LINK  SHORT since 2026-11-17 at 9.1420 | fixed: ended | trailing: stop now 8.8772
   combined rule LINK  SHORT since 2026-12-05 at 7.5630 | fixed: stop 8.4939 target 5.6898 | trailing: stop now 8.4939
   combined rule AVAX  SHORT since 2026-11-17 at 7.1200 | fixed: ended | trailing: stop now 7.2172
+  combined rule ADA   SHORT since 2026-12-27 at 0.1271 | fixed: stop 0.1403 target 0.1006 | trailing: stop now 0.1403
   combined rule AAVE  SHORT since 2026-11-17 at 108.55 | fixed: ended | trailing: stop now 103.55
   combined rule AAVE  SHORT since 2026-12-09 at 88.6400 | fixed: stop 100.24 target 65.2985 | trailing: stop now 100.24
   combined rule BCH   SHORT since 2026-11-17 at 208.60 | fixed: ended | trailing: stop now 202.91
@@ -74,9 +76,9 @@ THE RECORD - every signal, the same 1% at risk each, on a pretend 1,000 dollars
 THE PORTFOLIO LINE - the same trades under a limit (way B). Not used to judge a rule.
   limit on total open risk: 4% of the account (not final - his to change)
   record                                         1,000 became   full  reduced  not taken
-  combined rule / fixed exit / 13 coins              1,072.21      0       29          0
+  combined rule / fixed exit / 13 coins              1,072.21      0       30          0
   combined rule / fixed exit / original 3            1,070.81      7        0          0
-  combined rule / trailing exit / 13 coins             999.87      0       13         16
+  combined rule / trailing exit / 13 coins             999.87      0       14         16
   combined rule / trailing exit / original 3         1,000.00      4        0          3
   trend alone / fixed exit / 13 coins                1,072.21      0       32          0
   trend alone / fixed exit / original 3              1,070.81      8        0          0
@@ -84,7 +86,7 @@ THE PORTFOLIO LINE - the same trades under a limit (way B). Not used to judge a 
   trend alone / trailing exit / original 3           1,000.00      4        0          4
 
 HEALTH
-  signals written ON TIME (within 6 hours of the entry day opening): 11
+  signals written ON TIME (within 6 hours of the entry day opening): 12
   signals written LATE (worked out afterwards): 50
   THE TWO RECORDS AGREE: all 26 rows both hold are the same in the cloud's record and the laptop's, and neither lacks a row dated up to 2026-11-18
 
