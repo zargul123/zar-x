@@ -1,23 +1,17 @@
-⚠️ TwelveData request failed for ETH-USD: 404 Client Error: Not Found for url: https://api.twelvedata.com/time_series?symbol=ETH%2FUSD&interval=4h&apikey=***REDACTED***&outputsize=5000&format=JSON
-📉 TwelveData failed for ETH-USD. Falling back to Yahoo Finance.
-🔌 DATA INSTRUMENT OFFLINE for ETH-USD (4h).
-🔌 ETH-USD: data offline — its rows skipped this run
-⚠️ TwelveData request failed for SOL-USD: 404 Client Error: Not Found for url: https://api.twelvedata.com/time_series?symbol=SOL%2FUSD&interval=4h&apikey=***REDACTED***&outputsize=5000&format=JSON
-📉 TwelveData failed for SOL-USD. Falling back to Yahoo Finance.
-🔌 DATA INSTRUMENT OFFLINE for SOL-USD (4h).
-🔌 SOL-USD: data offline — its rows skipped this run
 ========================================================
   ZAR X GRADER — trend-claim report card (v2)
 ========================================================
-  Rows in all notebooks: 2651 (579 duplicate candle-claims discarded)
-  Unique claims        : 2072
-  Not yet gradable     : 419 (younger than 24h of market)
-  No directional claim : 63 (MIXED)
-  GRADED               : 214
-  CORRECT              : 118  (55.1%)
+  Rows in all notebooks: 2654 (579 duplicate candle-claims discarded)
+  Unique claims        : 2075
+  Not yet gradable     : 1247 (younger than 24h of market)
+  No directional claim : 153 (MIXED)
+  GRADED               : 675
+  CORRECT              : 374  (55.4%)
     BTC-USD: 118/214 (55%)
-  ALWAYS-UP PARROT     : 112/277 (40.4%)  <- the bar to beat
-  Verdict              : system BEATS the parrot (55.1% vs 40.4%)
+    ETH-USD: 126/232 (54%)
+    SOL-USD: 130/229 (57%)
+  ALWAYS-UP PARROT     : 348/828 (42.0%)  <- the bar to beat
+  Verdict              : system BEATS the parrot (55.4% vs 42.0%)
   (In an up-drifting market the parrot scores high with
    zero skill. Beating the COIN means nothing; beating
    the PARROT is the honest bar. Small samples lie.)
